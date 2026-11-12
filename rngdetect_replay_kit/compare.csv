@@ -1,0 +1,21 @@
+block,index,location,published,rule,generated,diff,claimed
+F1B1,0,"Table 2, row 2, column 2",0.799,floor,0.7996714153011233,-6.71e-04,1
+F1B1,1,"Table 2, row 3, column 2",0.736,floor,0.7361735698828815,-1.74e-04,1
+F1B1,2,"Table 2, row 4, column 2",0.814,floor,0.8147688538100692,-7.69e-04,1
+F1B1,3,"Table 2, row 5, column 2",0.902,floor,0.9023029856408026,-3.03e-04,1
+F1B1,4,"Table 2, row 6, column 2",0.726,floor,0.7265846625276664,-5.85e-04,1
+F1B1,5,"Table 2, row 7, column 2",0.726,floor,0.726586304305082,-5.86e-04,1
+F1B1,6,"Table 2, row 8, column 2",0.907,floor,0.9079212815507391,-9.21e-04,1
+F1B1,7,"Table 2, row 9, column 2",0.826,floor,0.8267434729152909,-7.43e-04,1
+F1B1,8,"Table 2, row 10, column 2",0.703,floor,0.7030525614065047,-5.26e-05,1
+F1B1,9,"Table 2, row 11, column 2",0.804,floor,0.8042560043585965,-2.56e-04,1
+F1B1,10,"Table 2, row 12, column 2",0.703,floor,0.7036582307187538,-6.58e-04,1
+F1B1,11,"Table 2, row 13, column 2",0.703,floor,0.7034270246429744,-4.27e-04,1
+F1B1,12,"Table 2, row 14, column 2",0.774,floor,0.7741962271566034,-1.96e-04,1
+F1B1,13,"Table 2, row 15, column 2",0.558,floor,0.5586719755342202,-6.72e-04,1
+F1B1,14,"Table 2, row 16, column 2",0.577,floor,0.5775082167486967,-5.08e-04,1
+F1B1,15,"Table 2, row 17, column 2",0.693,floor,0.6937712470759028,-7.71e-04,1
+F1B1,16,"Table 2, row 18, column 2",0.648,floor,0.6487168879665576,-7.17e-04,1
+F1B1,17,"Table 2, row 19, column 2",0.781,floor,0.7814247332595274,-4.25e-04,1
+F1B1,18,"Table 2, row 20, column 2",0.659,floor,0.6591975924478789,-1.98e-04,1
+F1B1,19,"Table 2, row 21, column 2",0.608,floor,0.6087696298664709,-7.70e-04,1
